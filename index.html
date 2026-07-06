@@ -142,6 +142,27 @@
         .faq-item.active .faq-icon {
             transform: rotate(45deg);
         }
+
+        /* Brand ticker styles */
+        .brand-item {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            white-space: nowrap;
+            padding: 0 20px;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #6C757D;
+            grayscale: 100%;
+            filter: grayscale(100%);
+            transition: opacity 0.3s ease, filter 0.3s ease, color 0.3s ease;
+        }
+
+        .brand-item:hover {
+            opacity: 1;
+            filter: grayscale(0%);
+            color: #111111;
+        }
     </style>
 </head>
 <body class="font-body text-brand-charcoal selection:bg-brand-orange selection:text-white">
@@ -154,7 +175,7 @@
             <div class="glass rounded-2xl px-6 py-4 flex justify-between items-center shadow-sm">
                 <!-- Logo -->
                 <a href="#" class="flex items-center gap-2 group">
-                    <img src="logo-lock-up-opt2_1.png" alt="Robenson Erano Logo" class="h-10 w-auto object-contain transition-transform group-hover:scale-105">
+                    <img src="logo-lock-up-opt2_1.png" alt="Robenson Erano Logo" class="h-16 w-auto object-contain transition-transform group-hover:scale-105">
                 </a>
 
                 <!-- Desktop Menu -->
@@ -253,29 +274,33 @@
         <!-- LOGO TICKER (Social Proof) -->
         <section class="border-y border-gray-200 bg-white py-10 overflow-hidden">
             <div class="container mx-auto px-6 max-w-7xl mb-6">
-                <p class="text-center text-sm font-semibold text-brand-gray uppercase tracking-widest">Trusted by growth-stage Amazon brands generating $500K–$10M+ Annually</p>
+                <p class="text-center text-sm font-semibold text-brand-gray uppercase tracking-widest">Trusted by established international brands</p>
             </div>
             <!-- Seamless Ticker (CSS approach) -->
-            <div class="flex whitespace-nowrap opacity-50 relative before:absolute before:inset-y-0 before:left-0 before:w-32 before:bg-gradient-to-r before:from-white before:to-transparent before:z-10 after:absolute after:inset-y-0 after:right-0 after:w-32 after:bg-gradient-to-l after:from-white after:to-transparent after:z-10">
-                <div class="animate-[marquee_30s_linear_infinite] flex items-center gap-12 px-10">
-                    <img src="amazon_brands_i_worked.png" alt="Brand logo" class="h-8 md:h-10 object-contain opacity-70 hover:opacity-100 transition-opacity duration-300">
-                    <img src="amazon_brands_i_worked.png" alt="Brand logo" class="h-8 md:h-10 object-contain opacity-70 hover:opacity-100 transition-opacity duration-300">
-                    <img src="amazon_brands_i_worked.png" alt="Brand logo" class="h-8 md:h-10 object-contain opacity-70 hover:opacity-100 transition-opacity duration-300">
-                    <img src="amazon_brands_i_worked.png" alt="Brand logo" class="h-8 md:h-10 object-contain opacity-70 hover:opacity-100 transition-opacity duration-300">
-                    <img src="amazon_brands_i_worked.png" alt="Brand logo" class="h-8 md:h-10 object-contain opacity-70 hover:opacity-100 transition-opacity duration-300">
-                </div>
-                <div class="animate-[marquee_30s_linear_infinite] flex items-center gap-12 px-10">
-                    <img src="amazon_brands_i_worked.png" alt="Brand logo" class="h-8 md:h-10 object-contain opacity-70 hover:opacity-100 transition-opacity duration-300">
-                    <img src="amazon_brands_i_worked.png" alt="Brand logo" class="h-8 md:h-10 object-contain opacity-70 hover:opacity-100 transition-opacity duration-300">
-                    <img src="amazon_brands_i_worked.png" alt="Brand logo" class="h-8 md:h-10 object-contain opacity-70 hover:opacity-100 transition-opacity duration-300">
-                    <img src="amazon_brands_i_worked.png" alt="Brand logo" class="h-8 md:h-10 object-contain opacity-70 hover:opacity-100 transition-opacity duration-300">
-                    <img src="amazon_brands_i_worked.png" alt="Brand logo" class="h-8 md:h-10 object-contain opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <div class="flex whitespace-nowrap opacity-70 relative before:absolute before:inset-y-0 before:left-0 before:w-32 before:bg-gradient-to-r before:from-white before:to-transparent before:z-10 after:absolute after:inset-y-0 after:right-0 after:w-32 after:bg-gradient-to-l after:from-white after:to-transparent after:z-10">
+                <div class="animate-[marquee_40s_linear_infinite] flex items-center">
+                    <span class="brand-item">SOLIDTEKNICS</span>
+                    <span class="brand-item">PORTMEIRION</span>
+                    <span class="brand-item italic">Bormioli Rocco</span>
+                    <span class="brand-item">NAMBÉ</span>
+                    <span class="brand-item">CIGTRUS</span>
+                    <span class="brand-item">Iron Forge Cable</span>
+                    <span class="brand-item">ILAYAPA</span>
+                    <span class="brand-item italic">Thonapu</span>
+                    <span class="brand-item">SOLIDTEKNICS</span>
+                    <span class="brand-item">PORTMEIRION</span>
+                    <span class="brand-item italic">Bormioli Rocco</span>
+                    <span class="brand-item">NAMBÉ</span>
+                    <span class="brand-item">CIGTRUS</span>
+                    <span class="brand-item">Iron Forge Cable</span>
+                    <span class="brand-item">ILAYAPA</span>
+                    <span class="brand-item italic">Thonapu</span>
                 </div>
             </div>
             <style>
                 @keyframes marquee {
                     0% { transform: translateX(0); }
-                    100% { transform: translateX(-100%); }
+                    100% { transform: translateX(-50%); }
                 }
             </style>
         </section>
