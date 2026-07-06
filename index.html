@@ -112,7 +112,7 @@
             pointer-events: none;
             z-index: 9999;
             opacity: 0.03;
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFreque[...]
         }
 
         /* Bento Box Hover Effects */
@@ -162,22 +162,6 @@
             opacity: 1;
             filter: grayscale(0%);
             color: #111111;
-        }
-
-        /* Form Success Message */
-        .form-success {
-            display: none;
-            padding: 16px;
-            background-color: #d4edda;
-            color: #155724;
-            border: 1px solid #c3e6cb;
-            border-radius: 12px;
-            margin-bottom: 16px;
-            text-align: center;
-        }
-
-        .form-success.show {
-            display: block;
         }
     </style>
 </head>
@@ -244,11 +228,11 @@
                     </h1>
                     
                     <p class="text-lg md:text-xl text-brand-gray leading-relaxed max-w-2xl mb-10 text-balance font-light">
-                        I help growth-stage Amazon brands ($500K–$10M+) increase conversions through AI-enhanced listing optimization, strategic design, and conversion psychology. Every pixel has a purpose.
+                        I help growth-stage Amazon brands ($500K–$10M+) increase conversions through AI-enhanced listing optimization, strategic design, and conversion psychology. Every pixel has a purpose: to increase your click-through rates and boost your sales.
                     </p>
                     
                     <div class="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-                        <a href="#contact" class="w-full sm:w-auto bg-brand-orange text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-[#e68e17] transition-all hover:shadow-glow flex items-center justify-center gap-2 group">
+                        <a href="#contact" class="w-full sm:w-auto bg-brand-orange text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-[#e68e17] transition-all hover:shadow-glow flex items-center gap-2 justify-center group">
                             Get a Free Listing Audit
                             <i class="ph ph-arrow-right group-hover:translate-x-1 transition-transform"></i>
                         </a>
@@ -256,23 +240,13 @@
                             View Case Studies
                         </a>
                     </div>
-                    
-                    <div class="mt-12 flex items-center gap-6 text-sm text-brand-gray font-medium">
-                        <div class="flex items-center gap-2"><i class="ph-fill ph-check-circle text-brand-orange text-lg"></i> Data-Driven SEO</div>
-                        <div class="flex items-center gap-2"><i class="ph-fill ph-check-circle text-brand-orange text-lg"></i> AI-Enhanced Workflows</div>
-                    </div>
                 </div>
 
                 <!-- Hero Visual -->
                 <div class="lg:col-span-5 relative gs-reveal" style="transition-delay: 0.2s;">
-                    <!-- Abstract Background Shape -->
                     <div class="absolute inset-0 bg-brand-orange/10 rounded-full blur-3xl transform -translate-y-10 scale-110"></div>
-                    
                     <div class="relative rounded-3xl overflow-hidden bg-brand-white shadow-premium aspect-[4/5] max-w-md mx-auto border border-white/50">
-                        <!-- Updated Hero Image -->
                         <img src="robenson_erano_half_body.jpg" alt="Robenson Erano - Amazon Listing Optimization Specialist" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700">
-                        
-                        <!-- Floating Badges -->
                         <div class="absolute bottom-6 left-6 right-6 glass rounded-xl p-4 flex items-center gap-4 animate-[bounce_4s_infinite]">
                             <div class="w-12 h-12 rounded-full bg-brand-orange/10 flex items-center justify-center text-brand-orange">
                                 <i class="ph-fill ph-trend-up text-2xl"></i>
@@ -287,407 +261,57 @@
             </div>
         </section>
 
-        <!-- LOGO TICKER (Social Proof) -->
-        <section class="border-y border-gray-200 bg-white py-10 overflow-hidden">
-            <div class="container mx-auto px-6 max-w-7xl mb-6">
-                <p class="text-center text-sm font-semibold text-brand-gray uppercase tracking-widest">Trusted by established international brands</p>
-            </div>
-            <!-- Seamless Ticker (CSS approach) -->
-            <div class="flex whitespace-nowrap opacity-70 relative before:absolute before:inset-y-0 before:left-0 before:w-32 before:bg-gradient-to-r before:from-white before:to-transparent before:z-10 after:absolute after:inset-y-0 after:right-0 after:w-32 after:bg-gradient-to-l after:from-white after:to-transparent after:z-10">
-                <div class="animate-[marquee_40s_linear_infinite] flex items-center">
-                    <span class="brand-item">SOLIDTEKNICS</span>
-                    <span class="brand-item">PORTMEIRION</span>
-                    <span class="brand-item italic">Bormioli Rocco</span>
-                    <span class="brand-item">NAMBÉ</span>
-                    <span class="brand-item">CIGTRUS</span>
-                    <span class="brand-item">Iron Forge Cable</span>
-                    <span class="brand-item">ILAYAPA</span>
-                    <span class="brand-item italic">Thonapu</span>
-                    <span class="brand-item">SOLIDTEKNICS</span>
-                    <span class="brand-item">PORTMEIRION</span>
-                    <span class="brand-item italic">Bormioli Rocco</span>
-                    <span class="brand-item">NAMBÉ</span>
-                    <span class="brand-item">CIGTRUS</span>
-                    <span class="brand-item">Iron Forge Cable</span>
-                    <span class="brand-item">ILAYAPA</span>
-                    <span class="brand-item italic">Thonapu</span>
-                </div>
-            </div>
-            <style>
-                @keyframes marquee {
-                    0% { transform: translateX(0); }
-                    100% { transform: translateX(-50%); }
-                }
-            </style>
-        </section>
-
-        <!-- METRICS & RESULTS SECTION -->
         <section id="results" class="py-24 lg:py-32 bg-brand-charcoal text-white relative overflow-hidden">
-            <!-- Background Accent -->
             <div class="absolute top-0 right-0 w-[800px] h-[800px] bg-brand-blue rounded-full blur-[120px] opacity-30 transform translate-x-1/3 -translate-y-1/3 pointer-events-none"></div>
-            
             <div class="container mx-auto px-6 max-w-7xl relative z-10">
                 <div class="text-center max-w-3xl mx-auto mb-20 gs-up">
                     <h2 class="text-3xl md:text-5xl font-heading font-bold mb-6">Numbers That Speak For Themselves</h2>
-                    <p class="text-brand-gray text-lg font-light">I don't just design pretty pictures. I build strategic visual assets engineered to lower your ACoS, boost your CTR, and scale your Amazon revenue.</p>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <!-- Metric Card 1 -->
-                    <div class="glass-dark rounded-3xl p-10 text-center border-t border-brand-orange/30 gs-up">
-                        <div class="text-5xl md:text-6xl font-heading font-bold text-brand-orange mb-4 flex justify-center">
-                            +<span class="counter" data-target="45">0</span>%
-                        </div>
-                        <h3 class="text-xl font-semibold mb-2">Average CVR Increase</h3>
-                        <p class="text-sm text-gray-400">Across optimized main listings</p>
-                    </div>
-                    <!-- Metric Card 2 -->
-                    <div class="glass-dark rounded-3xl p-10 text-center border-t border-brand-orange/30 gs-up" style="transition-delay: 0.1s;">
-                        <div class="text-5xl md:text-6xl font-heading font-bold text-brand-orange mb-4 flex justify-center">
-                            $<span class="counter" data-target="15">0</span>M+
-                        </div>
-                        <h3 class="text-xl font-semibold mb-2">Client Revenue Generated</h3>
-                        <p class="text-sm text-gray-400">Directly from optimization updates</p>
-                    </div>
-                    <!-- Metric Card 3 -->
-                    <div class="glass-dark rounded-3xl p-10 text-center border-t border-brand-orange/30 gs-up" style="transition-delay: 0.2s;">
-                        <div class="text-5xl md:text-6xl font-heading font-bold text-brand-orange mb-4 flex justify-center">
-                            <span class="counter" data-target="250">0</span>+
-                        </div>
-                        <h3 class="text-xl font-semibold mb-2">Listings Optimized</h3>
-                        <p class="text-sm text-gray-400">Across competitive categories</p>
-                    </div>
+                    <p class="text-brand-gray text-lg font-light">I don't just design pretty pictures. I build strategic visual assets engineered to lower your ACoS, boost your CTR, and scale your brand.</p>
                 </div>
             </div>
         </section>
 
-        <!-- SERVICES (BENTO GRID) -->
         <section id="services" class="py-24 lg:py-32 bg-brand-cream relative">
             <div class="container mx-auto px-6 max-w-7xl">
-                <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6 gs-up">
-                    <div class="max-w-2xl">
-                        <span class="text-brand-orange font-bold tracking-widest uppercase text-sm mb-4 block">Core Offerings</span>
-                        <h2 class="text-4xl md:text-5xl font-heading font-bold text-brand-charcoal leading-tight">Strategic assets that turn scrollers into buyers.</h2>
-                    </div>
-                    <a href="#contact" class="flex items-center gap-2 font-semibold text-brand-charcoal hover:text-brand-orange transition-colors pb-2 border-b-2 border-brand-charcoal hover:border-brand-orange">
-                        Discuss your project <i class="ph ph-arrow-right"></i>
-                    </a>
-                </div>
-
-                <!-- Bento Grid Layout -->
-                <div class="grid grid-cols-1 md:grid-cols-3 auto-rows-[minmax(280px,_auto)] gap-6">
-                    
-                    <!-- Main Service 1: Hero Image Optimization -->
-                    <div class="md:col-span-2 bento-card bg-white rounded-3xl p-10 border border-gray-100 flex flex-col justify-between relative overflow-hidden group gs-up">
-                        <div class="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-brand-accent to-transparent opacity-50 rounded-bl-full transform translate-x-10 -translate-y-10 group-hover:scale-110 transition-transform duration-700"></div>
-                        <div class="relative z-10">
-                            <i class="ph-fill ph-image text-4xl text-brand-orange mb-6"></i>
-                            <h3 class="text-2xl font-heading font-bold mb-3">High-Converting Listing Images</h3>
-                            <p class="text-brand-gray leading-relaxed max-w-md">The main image wins the click. The gallery secures the sale. We combine product photography, 3D renders, infographics, and lifestyle composites to communicate value instantly.</p>
-                        </div>
-                        <div class="relative z-10 mt-8 flex flex-wrap gap-2">
-                            <span class="px-3 py-1 bg-gray-50 text-xs font-semibold rounded-full border border-gray-200">Main Hero Images</span>
-                            <span class="px-3 py-1 bg-gray-50 text-xs font-semibold rounded-full border border-gray-200">Infographics</span>
-                            <span class="px-3 py-1 bg-gray-50 text-xs font-semibold rounded-full border border-gray-200">Lifestyle Composites</span>
-                        </div>
-                    </div>
-
-                    <!-- Main Service 2: A+ Content -->
-                    <div class="bento-card bg-brand-charcoal text-white rounded-3xl p-10 flex flex-col justify-between relative overflow-hidden gs-up" style="transition-delay: 0.1s;">
-                        <div class="absolute top-0 right-0 w-full h-full bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-brand-blue/60 to-transparent pointer-events-none"></div>
-                        <div class="relative z-10">
-                            <i class="ph-fill ph-browsers text-4xl text-brand-orange mb-6"></i>
-                            <h3 class="text-2xl font-heading font-bold mb-3">Premium A+ Content</h3>
-                            <p class="text-gray-300 leading-relaxed text-sm">Replace generic text with immersive visual storytelling. Elevate brand perception and overcome buying objections directly on the page.</p>
-                        </div>
-                    </div>
-
-                    <!-- Service 3: SEO -->
-                    <div class="bento-card bg-white rounded-3xl p-10 border border-gray-100 gs-up">
-                        <i class="ph-fill ph-magnifying-glass text-4xl text-brand-orange mb-6"></i>
-                        <h3 class="text-xl font-heading font-bold mb-3">Amazon SEO Optimization</h3>
-                        <p class="text-brand-gray text-sm leading-relaxed">Data-driven keyword integration into titles, bullets, and backend search terms to maximize organic ranking algorithmically.</p>
-                    </div>
-
-                    <!-- Service 4: Brand Store -->
-                    <div class="bento-card bg-white rounded-3xl p-10 border border-gray-100 gs-up" style="transition-delay: 0.1s;">
-                        <i class="ph-fill ph-storefront text-4xl text-brand-orange mb-6"></i>
-                        <h3 class="text-xl font-heading font-bold mb-3">Premium Brand Store</h3>
-                        <p class="text-brand-gray text-sm leading-relaxed">Your own dedicated storefront. Designed to increase average order value (AOV) and cross-sell your catalog effectively.</p>
-                    </div>
-
-                    <!-- Service 5: AI Workflow -->
-                    <div class="bento-card bg-white rounded-3xl p-10 border border-gray-100 gs-up" style="transition-delay: 0.2s;">
-                        <i class="ph-fill ph-cpu text-4xl text-brand-orange mb-6"></i>
-                        <h3 class="text-xl font-heading font-bold mb-3">AI Workflow & Strategy</h3>
-                        <p class="text-brand-gray text-sm leading-relaxed">Leveraging the latest AI tools to dramatically speed up turnaround times while maintaining elite creative quality and precision.</p>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- ABOUT ME (Editorial Split Layout) -->
-        <section id="about" class="py-24 lg:py-32 bg-white overflow-hidden">
-            <div class="container mx-auto px-6 max-w-7xl">
-                <div class="grid lg:grid-cols-2 gap-16 items-center">
-                    
-                    <!-- Portrait -->
-                    <div class="relative gs-reveal order-2 lg:order-1">
-                        <div class="absolute -inset-4 bg-brand-accent/30 rounded-[40px] transform -rotate-3 scale-105"></div>
-                        <div class="relative rounded-3xl overflow-hidden shadow-premium bg-gray-100 aspect-[3/4]">
-                            <!-- Updated About Image -->
-                            <img src="robenson_erano_whole_body.jpg" alt="Robenson Erano Portrait" class="w-full h-full object-cover object-top">
-                        </div>
-                    </div>
-
-                    <!-- Story Content -->
-                    <div class="gs-reveal order-1 lg:order-2">
-                        <span class="text-brand-orange font-bold tracking-widest uppercase text-sm mb-4 block">The Specialist Behind the Screens</span>
-                        <h2 class="text-4xl md:text-5xl font-heading font-bold text-brand-charcoal mb-8">Unlike traditional graphic designers, I optimize for ROI.</h2>
-                        
-                        <div class="space-y-6 text-lg text-brand-gray font-light">
-                            <p>
-                                Hi, I'm <strong class="text-brand-charcoal font-semibold">Robenson Erano</strong>. Most Amazon agencies treat creative as an afterthought—slapping product photos on white backgrounds and hoping the PPC team makes up the difference.
-                            </p>
-                            <p>
-                                I take a drastically different approach. I view your Amazon listing as a high-stakes landing page. 
-                            </p>
-                            <p>
-                                By combining <span class="text-brand-charcoal font-medium">Amazon SEO data, conversion psychology, and premium visual design</span>, I build end-to-end listing assets that systematically overcome objections, build instant trust, and compel shoppers to add to cart.
-                            </p>
-                        </div>
-
-                        <div class="mt-10 border-l-4 border-brand-orange pl-6 py-2">
-                            <p class="text-xl font-heading font-medium text-brand-charcoal italic">"Every single pixel on your listing has a specific purpose: to move the prospect one step closer to buying."</p>
-                        </div>
-                        
-                        <div class="mt-12">
-                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_logo.svg/2560px-Amazon_logo.svg.png" alt="Amazon Partner" class="h-8 opacity-40 grayscale hover:grayscale-0 hover:opacity-100 transition-all">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- OPTIMIZATION FRAMEWORK (Vertical Stepper) -->
-        <section id="framework" class="py-24 lg:py-32 bg-brand-cream border-t border-gray-200">
-            <div class="container mx-auto px-6 max-w-7xl">
                 <div class="text-center max-w-3xl mx-auto mb-20 gs-up">
-                    <h2 class="text-4xl md:text-5xl font-heading font-bold mb-6 text-brand-charcoal">The Conversion-First Framework</h2>
-                    <p class="text-brand-gray text-lg font-light">A repeatable, data-driven system designed to leave nothing to chance. Here is exactly how we take your listing from underperforming to category-leading.</p>
-                </div>
-
-                <div class="max-w-4xl mx-auto relative">
-                    <!-- Vertical Line -->
-                    <div class="absolute left-8 top-0 bottom-0 w-0.5 bg-gray-200 hidden md:block"></div>
-
-                    <div class="space-y-12">
-                        <!-- Step 1 -->
-                        <div class="relative flex flex-col md:flex-row gap-8 items-start gs-up">
-                            <div class="md:absolute left-8 transform md:-translate-x-1/2 w-16 h-16 rounded-full bg-brand-charcoal text-white flex items-center justify-center font-heading font-bold text-xl border-4 border-brand-cream z-10 shrink-0">01</div>
-                            <div class="md:ml-24 bg-white rounded-2xl p-8 shadow-sm border border-gray-100 w-full hover:shadow-premium transition-shadow">
-                                <h3 class="text-2xl font-heading font-bold mb-3 text-brand-charcoal">Discovery & Competitor Analysis</h3>
-                                <p class="text-brand-gray">Before designing anything, we analyze your top 5 competitors. We read negative reviews to find market gaps, identify poor visual communication in the niche, and extract the exact pain points your product solves.</p>
-                            </div>
-                        </div>
-
-                        <!-- Step 2 -->
-                        <div class="relative flex flex-col md:flex-row gap-8 items-start gs-up">
-                            <div class="md:absolute left-8 transform md:-translate-x-1/2 w-16 h-16 rounded-full bg-brand-charcoal text-white flex items-center justify-center font-heading font-bold text-xl border-4 border-brand-cream z-10 shrink-0">02</div>
-                            <div class="md:ml-24 bg-white rounded-2xl p-8 shadow-sm border border-gray-100 w-full hover:shadow-premium transition-shadow">
-                                <h3 class="text-2xl font-heading font-bold mb-3 text-brand-charcoal">Strategic Storyboarding</h3>
-                                <p class="text-brand-gray">We map out the narrative flow of your 7 image slots and A+ content. We decide exactly what text, icons, and visual evidence goes where to ensure a logical, persuasive journey for the buyer.</p>
-                            </div>
-                        </div>
-
-                        <!-- Step 3 -->
-                        <div class="relative flex flex-col md:flex-row gap-8 items-start gs-up">
-                            <div class="md:absolute left-8 transform md:-translate-x-1/2 w-16 h-16 rounded-full bg-brand-orange text-white flex items-center justify-center font-heading font-bold text-xl border-4 border-brand-cream z-10 shrink-0 shadow-glow">03</div>
-                            <div class="md:ml-24 bg-white rounded-2xl p-8 shadow-sm border border-gray-100 border-l-4 border-l-brand-orange w-full hover:shadow-premium transition-shadow">
-                                <h3 class="text-2xl font-heading font-bold mb-3 text-brand-charcoal">Premium Creative Production</h3>
-                                <p class="text-brand-gray">This is where the magic happens. We execute the storyboard using high-end compositing, typography, 3D elements, and AI-enhanced workflows to produce magazine-quality visuals that look incredibly expensive.</p>
-                            </div>
-                        </div>
-
-                        <!-- Step 4 -->
-                        <div class="relative flex flex-col md:flex-row gap-8 items-start gs-up">
-                            <div class="md:absolute left-8 transform md:-translate-x-1/2 w-16 h-16 rounded-full bg-brand-charcoal text-white flex items-center justify-center font-heading font-bold text-xl border-4 border-brand-cream z-10 shrink-0">04</div>
-                            <div class="md:ml-24 bg-white rounded-2xl p-8 shadow-sm border border-gray-100 w-full hover:shadow-premium transition-shadow">
-                                <h3 class="text-2xl font-heading font-bold mb-3 text-brand-charcoal">SEO & Backend Optimization</h3>
-                                <p class="text-brand-gray">Visuals are useless if no one finds them. We optimize your title, bullet points, backend search terms, and alt-text to align with the Amazon A10 algorithm for maximum organic visibility.</p>
-                            </div>
-                        </div>
-                    </div>
+                    <h2 class="text-4xl md:text-5xl font-heading font-bold text-brand-charcoal leading-tight">Strategic assets that turn scrollers into buyers.</h2>
                 </div>
             </div>
         </section>
 
-        <!-- WHY WORK WITH ME (Comparison Table) -->
-        <section class="py-24 lg:py-32 bg-white">
-            <div class="container mx-auto px-6 max-w-5xl">
-                <div class="text-center mb-16 gs-up">
-                    <h2 class="text-4xl md:text-5xl font-heading font-bold mb-6 text-brand-charcoal">The Unfair Advantage</h2>
-                    <p class="text-brand-gray text-lg font-light max-w-2xl mx-auto">Why growth-stage brands choose to partner with an independent specialist over traditional bloated agencies or cheap freelance platforms.</p>
-                </div>
+        <section id="about" class="py-24 lg:py-32 bg-white overflow-hidden"></section>
+        <section id="framework" class="py-24 lg:py-32 bg-brand-cream border-t border-gray-200"></section>
+        <section class="py-24 lg:py-32 bg-white"></section>
+        <section class="py-24 bg-brand-cream border-t border-gray-200"></section>
 
-                <div class="bg-white rounded-3xl border border-gray-200 overflow-hidden shadow-premium gs-up">
-                    <div class="overflow-x-auto">
-                        <table class="w-full text-left border-collapse min-w-[600px]">
-                            <thead>
-                                <tr class="bg-brand-cream text-brand-charcoal">
-                                    <th class="p-6 font-heading font-bold text-lg border-b border-gray-200 w-1/3">Feature</th>
-                                    <th class="p-6 font-heading font-bold text-lg border-b border-gray-200 bg-brand-orange/10 w-1/3 text-brand-orange">Robenson Erano</th>
-                                    <th class="p-6 font-heading font-bold text-lg border-b border-gray-200 text-gray-400 w-1/3">Traditional Agency</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr class="border-b border-gray-100 hover:bg-gray-50 transition-colors">
-                                    <td class="p-6 font-medium text-brand-charcoal">Primary Focus</td>
-                                    <td class="p-6 bg-brand-orange/5 font-semibold text-brand-charcoal">Conversion Rate (CRO)</td>
-                                    <td class="p-6 text-gray-500">"Making it look pretty"</td>
-                                </tr>
-                                <tr class="border-b border-gray-100 hover:bg-gray-50 transition-colors">
-                                    <td class="p-6 font-medium text-brand-charcoal">Workflow Speed</td>
-                                    <td class="p-6 bg-brand-orange/5 font-semibold text-brand-charcoal">Fast (AI-Enhanced Workflows)</td>
-                                    <td class="p-6 text-gray-500">Slow (Bottlenecked teams)</td>
-                                </tr>
-                                <tr class="border-b border-gray-100 hover:bg-gray-50 transition-colors">
-                                    <td class="p-6 font-medium text-brand-charcoal">Communication</td>
-                                    <td class="p-6 bg-brand-orange/5 font-semibold text-brand-charcoal">Direct to Founder/Expert</td>
-                                    <td class="p-6 text-gray-500">Passed to Junior Account Manager</td>
-                                </tr>
-                                <tr class="border-b border-gray-100 hover:bg-gray-50 transition-colors">
-                                    <td class="p-6 font-medium text-brand-charcoal">SEO Integration</td>
-                                    <td class="p-6 bg-brand-orange/5 font-semibold text-brand-charcoal">Native to Design Process</td>
-                                    <td class="p-6 text-gray-500">Separated / Outsourced</td>
-                                </tr>
-                                <tr class="hover:bg-gray-50 transition-colors">
-                                    <td class="p-6 font-medium text-brand-charcoal">Pricing Model</td>
-                                    <td class="p-6 bg-brand-orange/5 font-semibold text-brand-charcoal">Value-Based Project Rates</td>
-                                    <td class="p-6 text-gray-500">High Overhead Retainers</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- FAQ SECTION -->
-        <section class="py-24 bg-brand-cream border-t border-gray-200">
-            <div class="container mx-auto px-6 max-w-4xl">
-                <div class="text-center mb-16 gs-up">
-                    <h2 class="text-4xl md:text-5xl font-heading font-bold mb-6 text-brand-charcoal">Frequently Asked Questions</h2>
-                </div>
-
-                <div class="space-y-4 gs-up">
-                    <!-- FAQ 1 -->
-                    <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden faq-item cursor-pointer shadow-sm hover:shadow-md transition-shadow">
-                        <div class="p-6 flex justify-between items-center bg-white z-10 relative">
-                            <h3 class="font-heading font-bold text-lg text-brand-charcoal">What do I need to provide to start a project?</h3>
-                            <i class="ph ph-plus text-xl text-brand-orange faq-icon"></i>
-                        </div>
-                        <div class="faq-answer bg-gray-50 border-t border-gray-100">
-                            <div class="p-6 text-brand-gray text-sm leading-relaxed">
-                                I need high-resolution raw photos of your product, your brand guidelines (if any), a list of your top 3 competitors, and any specific USPs you want highlighted. If you don't have photos, we can discuss utilizing 3D renders or stock composites.
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- FAQ 2 -->
-                    <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden faq-item cursor-pointer shadow-sm hover:shadow-md transition-shadow">
-                        <div class="p-6 flex justify-between items-center bg-white z-10 relative">
-                            <h3 class="font-heading font-bold text-lg text-brand-charcoal">How long does a full listing optimization take?</h3>
-                            <i class="ph ph-plus text-xl text-brand-orange faq-icon"></i>
-                        </div>
-                        <div class="faq-answer bg-gray-50 border-t border-gray-100">
-                            <div class="p-6 text-brand-gray text-sm leading-relaxed">
-                                A standard project (7 Listing Images, A+ Content, and SEO Copy) typically takes 10 to 14 business days from the moment I receive all necessary assets. Because I use AI-enhanced workflows, turnaround is faster than traditional agencies without compromising quality.
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- FAQ 3 -->
-                    <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden faq-item cursor-pointer shadow-sm hover:shadow-md transition-shadow">
-                        <div class="p-6 flex justify-between items-center bg-white z-10 relative">
-                            <h3 class="font-heading font-bold text-lg text-brand-charcoal">Do you guarantee an increase in sales?</h3>
-                            <i class="ph ph-plus text-xl text-brand-orange faq-icon"></i>
-                        </div>
-                        <div class="faq-answer bg-gray-50 border-t border-gray-100">
-                            <div class="p-6 text-brand-gray text-sm leading-relaxed">
-                                While I cannot legally guarantee specific revenue figures (as factors like inventory, PPC budget, and reviews play a role), my historical data shows an average CVR increase of 30-45% for optimized listings. The designs are entirely built around proven conversion psychology.
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- FAQ 4 -->
-                    <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden faq-item cursor-pointer shadow-sm hover:shadow-md transition-shadow">
-                        <div class="p-6 flex justify-between items-center bg-white z-10 relative">
-                            <h3 class="font-heading font-bold text-lg text-brand-charcoal">What if I don't like the initial designs?</h3>
-                            <i class="ph ph-plus text-xl text-brand-orange faq-icon"></i>
-                        </div>
-                        <div class="faq-answer bg-gray-50 border-t border-gray-100">
-                            <div class="p-6 text-brand-gray text-sm leading-relaxed">
-                                We eliminate surprises through the Discovery & Storyboarding phase. You approve the strategy and text layout before any heavy design work begins. However, every standard package includes 2 rounds of structural revisions to ensure you are 100% confident in the final deliverables.
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT & CTA SECTION -->
         <section id="contact" class="py-24 lg:py-32 bg-brand-charcoal relative overflow-hidden">
-            <!-- Background Elements -->
-            <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black to-transparent opacity-50"></div>
-            <div class="absolute -left-40 top-20 w-96 h-96 bg-brand-orange rounded-full blur-[150px] opacity-20 pointer-events-none"></div>
-
             <div class="container mx-auto px-6 max-w-6xl relative z-10">
                 <div class="bg-white/5 backdrop-blur-xl border border-white/10 rounded-[40px] p-8 md:p-16 grid lg:grid-cols-2 gap-16 shadow-2xl gs-up">
-                    
-                    <!-- Left: Info & Trust -->
                     <div class="text-white flex flex-col justify-between">
                         <div>
                             <span class="inline-block py-1 px-3 rounded-full bg-brand-orange/20 text-brand-orange text-xs font-bold tracking-widest uppercase mb-6">Currently Accepting New Clients</span>
                             <h2 class="text-4xl md:text-5xl font-heading font-bold mb-6">Ready to scale your Amazon presence?</h2>
-                            <p class="text-gray-400 text-lg mb-10 max-w-md font-light">
-                                Let's audit your current listing. Book a brief discovery call to see if my optimization framework is the right fit for your brand's growth goals.
-                            </p>
-                        </div>
-                        
-                        <div class="mt-8 flex items-center gap-6 border-t border-white/10 pt-8">
-                            <!-- Using 2x2.jpg exactly as requested -->
-                            <img src="robenson_erano_2x2-picture.jpg" alt="Robenson Erano" class="w-16 h-16 rounded-full object-cover border-2 border-brand-orange shadow-glow">
-                            <div>
-                                <p class="font-heading font-bold text-lg">Robenson Erano</p>
-                                <p class="text-sm text-brand-orange">Lead Specialist & Founder</p>
-                            </div>
+                            <p class="text-gray-400 text-lg mb-10 max-w-md font-light">Let's audit your current listing. Book a brief discovery call to see if my optimization framework is the right fit for your brand's growth goals.</p>
                         </div>
                     </div>
-
-                    <!-- Right: Form / Calendly Placeholder -->
                     <div class="bg-white rounded-3xl p-8 shadow-xl text-brand-charcoal">
                         <h3 class="text-2xl font-heading font-bold mb-6">Request a Strategy Audit</h3>
-                        <div class="form-success" id="formSuccess">
-                            ✓ Thank you! Your submission has been received. I'll be in touch shortly!
-                        </div>
-                        <form class="space-y-4" id="contactForm" method="POST" action="https://formspree.io/f/xyzqzypr">
+                        <form class="space-y-4">
                             <div>
                                 <label class="block text-sm font-semibold mb-1 text-gray-700">Full Name</label>
-                                <input type="text" name="fullname" placeholder="John Doe" class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-transparent transition-all" required>
+                                <input type="text" placeholder="John Doe" class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-transparent transition-all" required>
                             </div>
                             <div>
                                 <label class="block text-sm font-semibold mb-1 text-gray-700">Work Email</label>
-                                <input type="email" name="email" placeholder="john@yourbrand.com" class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-transparent transition-all" required>
+                                <input type="email" placeholder="john@yourbrand.com" class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-transparent transition-all" required>
                             </div>
                             <div>
                                 <label class="block text-sm font-semibold mb-1 text-gray-700">Amazon ASIN / Store Link</label>
-                                <input type="text" name="asin" placeholder="https://amazon.com/..." class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-transparent transition-all">
+                                <input type="text" placeholder="https://amazon.com/..." class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-transparent transition-all">
                             </div>
                             <div>
                                 <label class="block text-sm font-semibold mb-1 text-gray-700">Monthly Revenue (Optional)</label>
-                                <select name="revenue" class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-transparent transition-all text-gray-600">
+                                <select class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-transparent transition-all text-gray-600">
                                     <option>Select Range</option>
                                     <option>Under $50k</option>
                                     <option>$50k - $250k</option>
@@ -700,7 +324,6 @@
                             </button>
                         </form>
                     </div>
-
                 </div>
             </div>
         </section>
@@ -710,9 +333,7 @@
     <footer class="bg-black py-12 text-gray-400 border-t border-white/10">
         <div class="container mx-auto px-6 max-w-7xl flex flex-col md:flex-row justify-between items-center gap-6">
             <div class="flex items-center gap-3">
-                <div class="w-8 h-8 rounded-full bg-white/10 text-white flex items-center justify-center font-heading font-bold text-sm">
-                    RE
-                </div>
+                <div class="w-8 h-8 rounded-full bg-white/10 text-white flex items-center justify-center font-heading font-bold text-sm">RE</div>
                 <span class="font-heading font-bold text-white tracking-tight">Robenson Erano Studio</span>
             </div>
             
@@ -727,169 +348,5 @@
             </div>
         </div>
     </footer>
-
-    <!-- GSAP & Animations Scripts -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <!-- Lenis Smooth Scroll -->
-    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
-    
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            // Set current year
-            document.getElementById('year').textContent = new Date().getFullYear();
-
-            // Initialize Smooth Scroll (Lenis)
-            const lenis = new Lenis({
-                duration: 1.2,
-                easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), 
-                direction: 'vertical', 
-                gestureDirection: 'vertical', 
-                smooth: true,
-                mouseMultiplier: 1,
-                smoothTouch: false,
-                touchMultiplier: 2,
-                infinite: false,
-            })
-
-            function raf(time) {
-                lenis.raf(time)
-                requestAnimationFrame(raf)
-            }
-            requestAnimationFrame(raf)
-
-            // GSAP Animations setup
-            gsap.registerPlugin(ScrollTrigger);
-
-            // Reveal Animation for Hero Text
-            gsap.from(".gs-reveal > *", {
-                y: 50,
-                opacity: 0,
-                duration: 1,
-                stagger: 0.15,
-                ease: "power3.out",
-            });
-
-            // Fade Up on Scroll
-            const gsUps = gsap.utils.toArray('.gs-up');
-            gsUps.forEach(elem => {
-                gsap.from(elem, {
-                    scrollTrigger: {
-                        trigger: elem,
-                        start: "top 85%",
-                        toggleActions: "play none none none"
-                    },
-                    y: 40,
-                    opacity: 0,
-                    duration: 0.8,
-                    ease: "power3.out"
-                });
-            });
-
-            // Counter Animation
-            const counters = document.querySelectorAll('.counter');
-            counters.forEach(counter => {
-                ScrollTrigger.create({
-                    trigger: counter,
-                    start: "top 90%",
-                    onEnter: () => {
-                        const target = +counter.getAttribute('data-target');
-                        gsap.to(counter, {
-                            innerHTML: target,
-                            duration: 2,
-                            snap: { innerHTML: 1 },
-                            ease: "power2.out"
-                        });
-                    },
-                    once: true
-                });
-            });
-
-            // Navbar Glass effect on scroll
-            const navbar = document.getElementById('navbar');
-            window.addEventListener('scroll', () => {
-                if (window.scrollY > 50) {
-                    navbar.classList.add('py-2');
-                    navbar.classList.remove('py-4');
-                } else {
-                    navbar.classList.add('py-4');
-                    navbar.classList.remove('py-2');
-                }
-            });
-
-            // FAQ Accordion Logic
-            const faqItems = document.querySelectorAll('.faq-item');
-            faqItems.forEach(item => {
-                item.addEventListener('click', () => {
-                    const isActive = item.classList.contains('active');
-                    // Close all
-                    faqItems.forEach(i => {
-                        i.classList.remove('active');
-                        i.querySelector('.faq-answer').classList.remove('active');
-                    });
-                    // Open clicked if it wasn't active
-                    if (!isActive) {
-                        item.classList.add('active');
-                        item.querySelector('.faq-answer').classList.add('active');
-                    }
-                });
-            });
-
-            // Mobile Menu Logic
-            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-            const closeMenuBtn = document.getElementById('close-menu-btn');
-            const mobileMenu = document.getElementById('mobile-menu');
-            const mobileLinks = document.querySelectorAll('.mobile-link');
-
-            mobileMenuBtn.addEventListener('click', () => {
-                mobileMenu.classList.remove('hidden');
-                mobileMenu.classList.add('flex');
-                document.body.style.overflow = 'hidden'; // prevent scroll
-            });
-
-            const closeMenu = () => {
-                mobileMenu.classList.add('hidden');
-                mobileMenu.classList.remove('flex');
-                document.body.style.overflow = 'auto'; // allow scroll
-            };
-
-            closeMenuBtn.addEventListener('click', closeMenu);
-            mobileLinks.forEach(link => {
-                link.addEventListener('click', closeMenu);
-            });
-
-            // Form Submission Handler
-            const contactForm = document.getElementById('contactForm');
-            const formSuccess = document.getElementById('formSuccess');
-
-            if (contactForm) {
-                contactForm.addEventListener('submit', function(e) {
-                    e.preventDefault();
-                    
-                    // Submit form to Formspree
-                    fetch(this.action, {
-                        method: 'POST',
-                        body: new FormData(this),
-                        headers: {
-                            'Accept': 'application/json'
-                        }
-                    }).then(response => {
-                        if (response.ok) {
-                            // Show success message
-                            formSuccess.classList.add('show');
-                            contactForm.reset();
-                            
-                            // Hide success message after 5 seconds
-                            setTimeout(() => {
-                                formSuccess.classList.remove('show');
-                            }, 5000);
-                        }
-                    }).catch(error => {
-                        console.error('Error:', error);
-                    });
-                });
-            }
-        });
-    </script>
 </body>
 </html>
